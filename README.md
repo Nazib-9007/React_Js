@@ -73,6 +73,6 @@ Planned areas of exploration include:
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Building modern user interfaces with React.js.\</sub>
-\</p>
+<p align="center">
+&#x20; <sub>Building modern user interfaces with React.js.</sub>
+</p>
