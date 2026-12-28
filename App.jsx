@@ -4,8 +4,9 @@ import "./App.css";
 // import UseEffect from "./Components/Hooks/UseEffect.jsx";
 // import List from "./Components/List";
 // import Props from './Components/Props.jsx'
-import UseEffData from './Components/Hooks/UseEffData.jsx'
-import UseRef from "./Components/Hooks/UseRef.jsx";
+// import UseEffData from './Components/Hooks/UseEffData.jsx'
+import UseMemo from "./Components/Hooks/UseMemo.jsx";
+// import UseRef from "./Components/Hooks/UseRef.jsx";
 
 function App() {
   // const [state, setState] = useState(true)
@@ -17,7 +18,8 @@ function App() {
       {/* <button onClick={() => setState(!state)}>Toggle</button>
       {state ? <UseEffect /> : ""} */}
       {/* <UseEffData /> */}
-      <UseRef />
+      {/* <UseRef /> */}
+      <UseMemo />
     </>
   );
 }
