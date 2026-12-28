@@ -5,6 +5,7 @@ import "./App.css";
 // import List from "./Components/List";
 // import Props from './Components/Props.jsx'
 import UseEffData from './Components/Hooks/UseEffData.jsx'
+import UseRef from "./Components/Hooks/UseRef.jsx";
 
 function App() {
   // const [state, setState] = useState(true)
@@ -15,7 +16,8 @@ function App() {
       {/* <UseState /> */}
       {/* <button onClick={() => setState(!state)}>Toggle</button>
       {state ? <UseEffect /> : ""} */}
-      <UseEffData />
+      {/* <UseEffData /> */}
+      <UseRef />
     </>
   );
 }
