@@ -6,7 +6,7 @@ export default function UseMemo() {
 
     function expensiveUse(num) {
         console.log("This is expensive function")
-        for (let i = 0; i < 1000000; i++) {}
+        // for (let i = 0; i < 1000000; i++) {}
         return num * 2
     }
 
